@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<!-- saved from url=(0033)https://fitplate06.streamlit.app/ -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no,user-scalable=no">
+    <meta name="theme-color" content="#FFFFFF">
+    <!-- Additional meta tags -->
+
+    <!--
+      We're putting icons here because ReactHelmet doesn't work for favicons.
+      See https://github.com/nfl/react-helmet/issues/430
+    -->
+
+    <!--
+    Following a mix of:
+    - https://medium.com/swlh/are-you-using-svg-favicons-yet-a-guide-for-modern-browsers-836a6aace3df
+    - https://css-tricks.com/svg-favicons-and-all-the-fun-things-we-can-do-with-them/
+    -->
+    <link id="favicon" rel="icon" href="https://fitplate06.streamlit.app/-/build/favicon.svg">
+    <!--
+    Including all these other <link> statements here just so they're all in the same place.
+    Not because we expect someone to Helmet-override them.
+    -->
+    <link id="alternate-favicon" rel="alternate icon" href="https://fitplate06.streamlit.app/-/build/favicon.ico">
+    <link rel="mask-icon" href="https://fitplate06.streamlit.app/favicon_safari_mask.png" color="#FF2B2B">
+    <link rel="apple-touch-icon" href="https://fitplate06.streamlit.app/-/build/favicon_256.png">
+    <link rel="manifest" href="https://fitplate06.streamlit.app/-/build/manifest.json">
+    <!-- Google Tag Manager -->
+    <script type="text/javascript" async="" src="./fitplatee_files/analytics.js.download"></script><script type="text/javascript" async="" src="./fitplatee_files/heap-.js.download"></script><script type="text/javascript" src="./fitplatee_files/commons.59560acdd69ed701c941.js.gz" async="" status="loaded"></script><script type="text/javascript" src="./fitplatee_files/heap.dynamic.js.gz" async="" status="loaded"></script><script type="text/javascript" async="" src="./fitplatee_files/analytics.min.js.download"></script><script async="" src="./fitplatee_files/gtm.js.download"></script><script>
+      (function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({
+          "gtm.start": new Date().getTime(),
+          event: "gtm.js",
+        });
+        var f = d.getElementsByTagName(s)[0],
+          j = d.createElement(s),
+          dl = l != "dataLayer" ? "&l=" + l : "";
+        j.async = true;
+        j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+        f.parentNode.insertBefore(j, f);
+      })(window, document, "script", "dataLayer", "GTM-52GRQSL");
+    </script>
+    <!-- End Google Tag Manager -->
+    <!-- Segment -->
+    <script>
+      !(function () {
+        var analytics = (window.analytics = window.analytics || []);
+        if (!analytics.initialize)
+          if (analytics.invoked)
+            window.console && console.error && console.error("Segment snippet included twice.");
+          else {
+            analytics.invoked = !0;
+            analytics.methods = [
+              "trackSubmit",
+              "trackClick",
+              "trackLink",
+              "trackForm",
+              "pageview",
+              "identify",
+              "reset",
+              "group",
+              "track",
+              "ready",
+              "alias",
+              "debug",
+              "page",
+              "once",
+              "off",
+              "on",
+              "addSourceMiddleware",
+              "addIntegrationMiddleware",
+              "setAnonymousId",
+              "addDestinationMiddleware",
+            ];
+            analytics.factory = function (e) {
+              return function () {
+                var t = Array.prototype.slice.call(arguments);
+                t.unshift(e);
+                analytics.push(t);
+                return analytics;
+              };
+            };
+            for (var e = 0; e < analytics.methods.length; e++) {
+              var key = analytics.methods[e];
+              analytics[key] = analytics.factory(key);
+            }
+            analytics.load = function (key, e) {
+              var t = document.createElement("script");
+              t.type = "text/javascript";
+              t.async = !0;
+              t.src = "https://cdn.segment.com/analytics.js/v1/" + key + "/analytics.min.js";
+              var n = document.getElementsByTagName("script")[0];
+              n.parentNode.insertBefore(t, n);
+              analytics._loadOptions = e;
+            };
+            analytics.SNIPPET_VERSION = "4.13.1";
+            analytics.load("GI7vYWHNmWwHbyFjBrvL0jOBA1TpZOXC");
+            // analytics.page()
+          }
+      })();
+    </script>
+    <!-- End Segment -->
+    <script type="module" crossorigin="" src="./fitplatee_files/index-C64tYzo1.js.download"></script>
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/rolldown-runtime-CNC7AqOf.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/jsx-runtime-BtyjnKZj.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/cn-BL4Yr5Jy.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/routes-CSGpNduz.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/bufferedData-ymD0tp_Q.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/schemas-L83AYoat.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/tooltip-BsyV69JW.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/snowflakeOAuth-CP2Mi8ce.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/page-DLqcrjay.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/index.module-Bbot1wPI.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/esm-CXhqkufa.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/errorDetails-BoeL7g8o.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/emoji_u1f626-DA0aHyeW.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/errorPage-DtQEtg-l.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/error-CKp5INhO.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/CarouselOfStreamlitExampleApp-WHt6QRj6.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/SmallDivider-aZaLlqBs.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/login-Dp4-rpHn.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/notFound-D3Vkk4JB.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/confirmationModal-COfapONF.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/toNumber-DbB6oL3o.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/icon_analytics-CE5MjYW7.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/trim-fevNy93Q.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/popoverMenu-BrgDNEiW.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/isEqual-FA5sKucW.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/terminalContent-BNWNl_Ab.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/CSSTransition-oDCgYdF-.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/useAppState-Bkgg6Pe1.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/queryGithubRepository-DvN5KVoR.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/streamlitAppContext-BB7rdvC6.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/toFinite-D4fzptVD.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/icon_star_outline-D5BaOa6k.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/usePythonVersions-DKgqjPVB.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/appSettings-DEh_lSrY.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/useUserDetails-DTOvgAbZ.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/banner-yxItDV4t.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/icon_github-CfLfIzZH.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/icon_edit-DHRxkIDl.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/iframe-PlC_b34Z.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/ProfilePagePreview-1q3WSyjU.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/states-dnlZ_0fD.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/streamlitAppPage-Dj0fw3Kn.js">
+    <link rel="modulepreload" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/replayStats-C6TwcZID.js">
+    <link rel="stylesheet" crossorigin="" href="./fitplatee_files/schemas-Iu3KQOQJ.css">
+    <link rel="stylesheet" crossorigin="" href="./fitplatee_files/tooltip-D2S4___1.css">
+    <link rel="stylesheet" crossorigin="" href="./fitplatee_files/page-64Xl_BNC.css">
+    <link rel="stylesheet" crossorigin="" href="./fitplatee_files/errorDetails-BDQowOym.css">
+    <link rel="stylesheet" crossorigin="" href="./fitplatee_files/errorPage-CK-Jpwy3.css">
+    <link rel="stylesheet" crossorigin="" href="./fitplatee_files/CarouselOfStreamlitExampleApp-2FXfzJGp.css">
+    <link rel="stylesheet" crossorigin="" href="./fitplatee_files/SmallDivider-BlS60Rb-.css">
+    <link rel="stylesheet" crossorigin="" href="./fitplatee_files/login-CRVde-_5.css">
+    <link rel="stylesheet" crossorigin="" href="./fitplatee_files/notFound-BzJWtTwJ.css">
+    <link rel="stylesheet" crossorigin="" href="./fitplatee_files/confirmationModal-BwNoJBuP.css">
+    <link rel="stylesheet" crossorigin="" href="./fitplatee_files/popoverMenu-D49xGQkE.css">
+    <link rel="stylesheet" crossorigin="" href="./fitplatee_files/terminalContent-C2n1Mjw6.css">
+    <link rel="stylesheet" crossorigin="" href="./fitplatee_files/useAppState-BjTUZpyD.css">
+    <link rel="stylesheet" crossorigin="" href="./fitplatee_files/icon_star_outline-DH69RDEi.css">
+    <link rel="stylesheet" crossorigin="" href="./fitplatee_files/usePythonVersions-CBwCrTS9.css">
+    <link rel="stylesheet" crossorigin="" href="./fitplatee_files/appSettings-jOmLW4LG.css">
+    <link rel="stylesheet" crossorigin="" href="./fitplatee_files/banner-D2t2_Ovp.css">
+    <link rel="stylesheet" crossorigin="" href="./fitplatee_files/ProfilePagePreview-BWWUYPxS.css">
+    <link rel="stylesheet" crossorigin="" href="./fitplatee_files/states-8om4j6Tx.css">
+    <link rel="stylesheet" crossorigin="" href="./fitplatee_files/index-DTi8xfAz.css">
+  <style media=""></style><link rel="modulepreload" as="script" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/subdomain-CdAQHyyG.js"><link rel="modulepreload" as="script" crossorigin="" href="https://fitplate06.streamlit.app/-/build/assets/draftBarLayout-Bpb6frd7.js"><link rel="stylesheet" crossorigin="" href="./fitplatee_files/subdomain-CaQ_fr4L.css"><title>Streamlit</title></head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"><div class=""><div class="_streamlitAppContainer_1j65n_1"><div class="_stateContainer_1j65n_26" style="padding-left: 0px; padding-right: 0px;"><div class="_pendingStateRedesignScreenshot_1ud17_13"><svg width="301" height="165" viewBox="0 0 301 165" fill="none" xmlns="http://www.w3.org/2000/svg" class="_logo_1ud17_20"><path d="M150.731 101.547L98.1387 73.7471L6.84674 25.4969C6.7634 25.4136 6.59674 25.4136 6.51341 25.4136C3.18007 23.8303 -0.236608 27.1636 1.0134 30.497L47.5302 149.139L47.5385 149.164C47.5885 149.281 47.6302 149.397 47.6802 149.514C49.5885 153.939 53.7552 156.672 58.2886 157.747C58.6719 157.831 58.9461 157.906 59.4064 157.998C59.8645 158.1 60.5052 158.239 61.0552 158.281C61.1469 158.289 61.2302 158.289 61.3219 158.297H61.3886C61.4552 158.306 61.5219 158.306 61.5886 158.314H61.6802C61.7386 158.322 61.8052 158.322 61.8636 158.322H61.9719C62.0386 158.331 62.1052 158.331 62.1719 158.331V158.331C121.084 164.754 180.519 164.754 239.431 158.331V158.331C240.139 158.331 240.831 158.297 241.497 158.231C241.714 158.206 241.922 158.181 242.131 158.156C242.156 158.147 242.189 158.147 242.214 158.139C242.356 158.122 242.497 158.097 242.639 158.072C242.847 158.047 243.056 158.006 243.264 157.964C243.681 157.872 243.87 157.806 244.436 157.611C245.001 157.417 245.94 157.077 246.527 156.794C247.115 156.511 247.522 156.239 248.014 155.931C248.622 155.547 249.201 155.155 249.788 154.715C250.041 154.521 250.214 154.397 250.397 154.222L250.297 154.164L150.731 101.547Z" fill="#FF4B4B"></path><path d="M294.766 25.4981H294.683L203.357 73.7483L254.124 149.357L300.524 30.4981V30.3315C301.691 26.8314 298.108 23.6648 294.766 25.4981" fill="#7D353B"></path><path d="M155.598 2.55572C153.264 -0.852624 148.181 -0.852624 145.931 2.55572L98.1389 73.7477L150.731 101.548L250.398 154.222C251.024 153.609 251.526 153.012 252.056 152.381C252.806 151.456 253.506 150.465 254.123 149.356L203.356 73.7477L155.598 2.55572Z" fill="#BD4043"></path></svg><svg id="Layer_2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 128 128" xml:space="preserve" class="_emoji_ylr8u_1"><path d="M44.57,73.85l-24.73-2.21c0,0-0.09,2.85-0.09,5.54c0,3.1,0.61,5.63,0.61,5.63S5.29,86.52,4.02,98.06 s21.4,26.33,55.47,25.9s54.9-13.66,56.03-25.76S97.36,83.28,97.36,83.28l0.84-6.48c0,0,20.13-1.13,21.12-11.12s-8.73-9.15-8.73-9.15 s3.24,3.38,3.1,6.05c-0.14,2.67-1.97,5.63-6.62,6.9c-4.65,1.27-11.26,1.97-11.26,1.97L44.57,73.85z" style="fill: rgb(187, 206, 211);"></path><path d="M101.72,52.31l-4.65,3.1l0.56,2.11c0,0,9.15-0.84,12.81,0.56c3.66,1.41,7.18,7.32,7.18,7.32 l4.36-5.91l-15.35-8.59L101.72,52.31z" style="fill: rgb(106, 165, 172);"></path><path d="M40.2,95.2c0,0-11.71-2.98-12.76-0.47c-0.75,1.78,4.25,7.18,7.79,9.95 c3.47,2.72,12.18,7.79,23.37,7.79c12.2,0,19.99-4.5,24.59-7.98c3.92-2.96,7.88-9.39,6.95-10.42C89.19,93.04,40.2,95.2,40.2,95.2z" style="fill: rgb(106, 165, 172);"></path><path d="M21.01,86.42c0,0-12.79,3.87-12.53,11.78c0.28,8.63,16.89,20.93,51.34,20.84 c34.44-0.09,50.59-14.55,51.43-22.24c0.84-7.7-14.73-10.14-14.73-10.14S92.2,111.44,59.72,112C28.46,112.54,21.01,86.42,21.01,86.42 z" style="fill: rgb(224, 224, 224);"></path><path d="M96.61,47.9c0,0,8.4-0.71,12.86-0.19c5.63,0.66,14.45,4.88,14.27,14.92s-9.39,14.73-15.02,16.61 c-4.09,1.36-14.36,1.78-14.36,1.78l1.03-6.19c0,0,8.63,0,12.95-1.6s8.54-5.26,8.63-10.7c0.11-6.22-7.13-8.07-12.48-7.98 c-5.35,0.09-10.42,1.31-10.42,1.31L96.61,47.9z" style="fill: rgb(224, 224, 224);"></path><path d="M58.5,29.08c-25.76,0.65-39.84,11.83-40.26,19.85c-0.42,8.02,1.7,30.29,4.65,37.73 c3.24,8.17,12.53,22.1,37.73,21.12s32.38-15.06,34.49-23.79c1.54-6.37,4.79-30.23,3.94-36.32C98.2,41.61,86.52,28.38,58.5,29.08z" style="fill: rgb(224, 224, 224);"></path><path d="M96.61,90.41c0.08,1.27,3.65,2.06,2.82,6.01c-0.94,4.41-5.16,5.16-5.07,6.85 c0.11,1.99,10.7,0.47,11.17-6.38C105.99,90.04,96.51,89.01,96.61,90.41z" style="fill: rgb(255, 255, 255);"></path><path d="M20.59,91.73c1.12,0.98-1.02,2.28-1.78,4.32c-1.13,3,3.28,7.7,8.63,10.32 c3.77,1.85,9.32,3.5,9.2,5.26c-0.19,2.63-25.06-4.12-25.06-12.95C11.58,91.16,19.08,90.41,20.59,91.73z" style="fill: rgb(255, 255, 255);"></path><path d="M23.5,62.91c-1.47,1.68-1,13.47,1.6,20.93c2.25,6.48,4.79,10.32,7.32,10.42 c2.53,0.09-1.6-10.51-1.41-17.36c0.19-6.85,0-8.73-1.41-10.32C28.19,64.98,24.81,61.41,23.5,62.91z" style="fill: rgb(255, 255, 255);"></path><path d="M59.25,36.07c-17.17,0.24-35.19,7.32-34.82,16.52c0.38,9.2,18.3,14.08,35.57,14.17 c17.27,0.09,32.94-7.04,33.04-14.64C93.13,44.52,79.43,35.79,59.25,36.07z" style="fill: rgb(109, 75, 65);"></path><path d="M28.75,50.71c0,3,4.22,4.17,7.04,4.32c3.57,0.19,6.19-0.94,6.48-2.72c0.28-1.78-1.41-3.38,0.94-4.79 c2.35-1.41,5.2-0.6,8.73,0.47c4.04,1.22,10.42,5.44,13.89,3.75c3.47-1.69-0.28-4.6,1.31-5.73s5.16-1.13,10.14,0.66 c4.97,1.78,9.48,4.88,11.17,3.57c1.69-1.31-3.99-7.38-17.08-9.67c-11.83-2.06-24.93-0.71-31.91,1.78 C32.88,44.71,28.75,48.09,28.75,50.71z" style="fill: rgb(181, 144, 117);"></path><path d="M70.42,54.94c-5.82,2.25-15.58-3.85-21.12-3.19c-2.91,0.35-3.75,3.66-1.03,4.79 c2.72,1.13,3.15-0.97,6.57,0.28c4.48,1.65,13.79,3.45,16.99,2.25c4.42-1.66,3.85-3.94,5.54-4.22c2.8-0.47,5.6,2.58,7.13,0.84 c1.41-1.6-0.02-3.48-4.69-5.16c-3.66-1.31-6.5-1.64-7.32-0.56C71.55,51.18,73.27,53.83,70.42,54.94z" style="fill: rgb(181, 144, 116);"></path><path d="M82.9,3.51c-0.86,2.23,3.66,4.22,0.75,8.35c-2.42,3.43-22.4-0.93-30.69,9.29 c-7.23,8.92-1.31,18.4,0.38,21.12c1.69,2.72,5.44,7.04,8.26,6.29c2.82-0.75-1.5-10.98,6.38-16.14s19-5.23,23.93-11.64 c3.75-4.88,1.41-12.11-2.16-15.77C87.16,2.34,83.84,1.06,82.9,3.51z" style="opacity: 0.4; fill: rgb(184, 206, 212);"></path></svg><p>Hmm... looks like it's taking longer than normal.
+Check back in a minute or two!</p><div class="_appScreenshotBorderFrame_1ud17_27"><img alt="App Screenshot" src="./fitplatee_files/Raw_App_Screenshot.png"></div></div></div></div></div><div class=""></div></div>
+
+    <!-- Status page embed -->
+    <script src="./fitplatee_files/script.js.download"></script><iframe src="./fitplatee_files/frame.html" title="Streamlit Cloud Status" aria-hidden="true" tabindex="-1" style="position: fixed; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; box-shadow: rgba(9, 20, 66, 0.25) 0px 20px 32px -8px; z-index: 9999; transition: left 1s, bottom 1s, right 1s; height: 115px; width: 320px; left: -9999px; right: auto; bottom: 60px;"></iframe>
+  
+
+</body></html>
